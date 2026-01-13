@@ -1,0 +1,6 @@
+{
+    "git.postCommitCommand": "push",                        // Changes "Commit" button in source control tab to "Commit & Push"
+    "github.copilot.inlineSuggest.enable": false,           // Disables the automatic inline code completion and suggestions.
+    "github.copilot.editor.enableAutoCompletions": false,
+    "chat.disableAIFeatures": true                          // Hides AI-related UI elements like the chat panel and status bar icons. 
+}
