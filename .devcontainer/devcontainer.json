@@ -1,0 +1,35 @@
+{
+    "image": "mcr.microsoft.com/devcontainers/java:25",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "vscjava.vscode-java-pack", //Extension Pack for Java: Java, Maven, Gradle, IntelliCode
+                "yzhang.markdown-all-in-one" //Markdown All in One: advanced markdown support
+            ],
+            "settings": {
+                "java.server.launchMode": "Standard", //starts container in mode to compile/run code vs. lightweight mode is basically to just read code. starting in standard mode is much slower, read more here: https://code.visualstudio.com/docs/java/java-project#_lightweight-mode
+                "editor.wordWrap": "on", //turn on word wrapping
+                "editor.inlayHints.enabled": "off", //inlay hints are like param names before arguments
+                //set vertical ruler position
+                "editor.rulers": [
+                    120
+                ],
+                //settings to format file on save
+                "editor.formatOnSave": true,
+                "editor.formatOnSaveMode": "modificationsIfAvailable",
+                "editor.formatOnType": true,
+                //italicize comments
+                "editor.tokenColorCustomizations": {
+                    "textMateRules": [
+                        {
+                            "scope": "comment",
+                            "settings": {
+                                "fontStyle": "italic"
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}
